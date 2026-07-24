@@ -1,0 +1,13 @@
+# ignore all
+*
+
+# ignore this file
+!.gitignore
+!main.py
+
+
+# -----------------------------
+# Unstage the venv folder
+
+# Run this command in your VS Code terminal to remove venv from Git's index without deleting the local files:
+# git rm -r --cached venv
