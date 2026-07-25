@@ -13,4 +13,4 @@ def root():
 @app.post("/items")
 def create_item(item: str):
     items.append(item)
-    return item
+    return items
